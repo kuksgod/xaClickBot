@@ -5,7 +5,7 @@
   "id": "lucas2102lu.xaclickbot",
   "name": "xaClickBot",
   "developer": "lucas2102lu",
-  "description": "ClickBot com seletor de arquivos (.mp3, .ogg, .wav) do celular e botao + para ate 5 sons por formato.",
+  "description": "ClickBot com seletor de arquivos (.mp3, .ogg, .wav) do celular e ate 5 sons por formato.",
   "settings": {
     "enabled": {
       "name": "Ativar ClickBot",
@@ -18,41 +18,20 @@
       "default": "3000",
       "one-of": ["3000", "5000"]
     },
-    "mp3-count": {
-      "name": "Quantidade de MP3 (aperte +)",
-      "type": "int",
-      "default": 1,
-      "min": 1,
-      "max": 5
-    },
-    "mp3-1": { "name": "Clique MP3 #1", "type": "file", "default": "" },
-    "mp3-2": { "name": "Clique MP3 #2", "type": "file", "default": "", "enable-if": "mp3-count >= 2" },
-    "mp3-3": { "name": "Clique MP3 #3", "type": "file", "default": "", "enable-if": "mp3-count >= 3" },
-    "mp3-4": { "name": "Clique MP3 #4", "type": "file", "default": "", "enable-if": "mp3-count >= 4" },
-    "mp3-5": { "name": "Clique MP3 #5", "type": "file", "default": "", "enable-if": "mp3-count >= 5" },
-    "ogg-count": {
-      "name": "Quantidade de OGG (aperte +)",
-      "type": "int",
-      "default": 1,
-      "min": 1,
-      "max": 5
-    },
-    "ogg-1": { "name": "Clique OGG #1", "type": "file", "default": "" },
-    "ogg-2": { "name": "Clique OGG #2", "type": "file", "default": "", "enable-if": "ogg-count >= 2" },
-    "ogg-3": { "name": "Clique OGG #3", "type": "file", "default": "", "enable-if": "ogg-count >= 3" },
-    "ogg-4": { "name": "Clique OGG #4", "type": "file", "default": "", "enable-if": "ogg-count >= 4" },
-    "ogg-5": { "name": "Clique OGG #5", "type": "file", "default": "", "enable-if": "ogg-count >= 5" },
-    "wav-count": {
-      "name": "Quantidade de WAV (aperte +)",
-      "type": "int",
-      "default": 1,
-      "min": 1,
-      "max": 5
-    },
-    "wav-1": { "name": "Clique WAV #1", "type": "file", "default": "" },
-    "wav-2": { "name": "Clique WAV #2", "type": "file", "default": "", "enable-if": "wav-count >= 2" },
-    "wav-3": { "name": "Clique WAV #3", "type": "file", "default": "", "enable-if": "wav-count >= 3" },
-    "wav-4": { "name": "Clique WAV #4", "type": "file", "default": "", "enable-if": "wav-count >= 4" },
-    "wav-5": { "name": "Clique WAV #5", "type": "file", "default": "", "enable-if": "wav-count >= 5" }
+    "mp3-1": { "name": "Clique MP3 #1", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.mp3"], "description": "MP3" } ] } },
+    "mp3-2": { "name": "Clique MP3 #2", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.mp3"], "description": "MP3" } ] } },
+    "mp3-3": { "name": "Clique MP3 #3", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.mp3"], "description": "MP3" } ] } },
+    "mp3-4": { "name": "Clique MP3 #4", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.mp3"], "description": "MP3" } ] } },
+    "mp3-5": { "name": "Clique MP3 #5", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.mp3"], "description": "MP3" } ] } },
+    "ogg-1": { "name": "Clique OGG #1", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.ogg"], "description": "OGG" } ] } },
+    "ogg-2": { "name": "Clique OGG #2", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.ogg"], "description": "OGG" } ] } },
+    "ogg-3": { "name": "Clique OGG #3", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.ogg"], "description": "OGG" } ] } },
+    "ogg-4": { "name": "Clique OGG #4", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.ogg"], "description": "OGG" } ] } },
+    "ogg-5": { "name": "Clique OGG #5", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.ogg"], "description": "OGG" } ] } },
+    "wav-1": { "name": "Clique WAV #1", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.wav"], "description": "WAV" } ] } },
+    "wav-2": { "name": "Clique WAV #2", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.wav"], "description": "WAV" } ] } },
+    "wav-3": { "name": "Clique WAV #3", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.wav"], "description": "WAV" } ] } },
+    "wav-4": { "name": "Clique WAV #4", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.wav"], "description": "WAV" } ] } },
+    "wav-5": { "name": "Clique WAV #5", "type": "file", "default": { "win": "", "mac": "", "android": "", "ios": "" }, "control": { "filters": [ { "files": ["*.wav"], "description": "WAV" } ] } }
   }
 }
