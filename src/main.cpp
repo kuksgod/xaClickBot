@@ -13,14 +13,9 @@ public:
     static std::vector<std::string> getActiveSounds() {
         std::vector<std::string> valid;
         const char* types[3] = {"mp3", "ogg", "wav"};
-        const char* countKeys[3] = {"mp3-count", "ogg-count", "wav-count"};
 
         for (int t = 0; t < 3; t++) {
-            int limit = Mod::get()->getSettingValue<int64_t>(countKeys[t]);
-            if (limit < 1) limit = 1;
-            if (limit > 5) limit = 5;
-
-            for (int i = 1; i <= limit; i++) {
+            for (int i = 1; i <= 5; i++) {
                 std::string key = std::string(types[t]) + "-" + std::to_string(i);
                 auto path = Mod::get()->getSettingValue<std::filesystem::path>(key);
                 std::string pathStr = path.string();
