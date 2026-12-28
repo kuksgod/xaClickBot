@@ -1,38 +1,31 @@
 {
-	"geode": "6.1.0",
-	"gd": {
-		"android": "2.2091"
-	},
-	"version": "v1.0.0",
-	"id": "lucas2102lu.xaclickbot",
-	"name": "xaClickBot",
-	"developer": "lucas2102lu",
-	"description": "Clickbot procedural ultra-realista para spam no Geometry Dash",
-	"settings": {
-		"enabled": {
-			"name": "Ativar Clickbot",
-			"type": "bool",
-			"default": true
-		},
-		"releases": {
-			"name": "Sons de Release",
-			"type": "bool",
-			"default": true
-		},
-		"volume": {
-			"name": "Volume",
-			"type": "float",
-			"default": 0.85,
-			"min": 0.0,
-			"max": 1.0
-		},
-		"spam-threshold": {
-			"name": "Sensibilidade do Spam (ms)",
-			"description": "Intervalo abaixo disso ativa o modo spam mais seco e rapido",
-			"type": "int",
-			"default": 75,
-			"min": 30,
-			"max": 150
-		}
-	}
+  "geode": "6.1.0",
+  "gd": { "android": "2.2091" },
+  "version": "v1.1.0",
+  "id": "lucas2102lu.xaclickbot",
+  "name": "xaClickBot",
+  "developer": "lucas2102lu",
+  "description": "ClickBot com 5 sons reais de mouse variados e suporte ate 5000 CPS.",
+  "resources": {
+    "files": [
+      "resources/click1.wav",
+      "resources/click2.wav",
+      "resources/click3.wav",
+      "resources/click4.wav",
+      "resources/click5.wav"
+    ]
+  },
+  "settings": {
+    "enabled": {
+      "name": "Ativar ClickBot",
+      "type": "bool",
+      "default": true
+    },
+    "max-cps": {
+      "name": "Limite Maximo de CPS",
+      "type": "string",
+      "default": "3000",
+      "one-of": ["3000", "5000"]
+    }
+  }
 }
