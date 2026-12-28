@@ -39,10 +39,8 @@ class $modify(ClickBotLayer, GJBaseGameLayer) {
             static steady_clock::time_point lastClickTime = steady_clock::now() - seconds(1);
             auto now = steady_clock::now();
 
-            std::string limitStr = Mod::get()->getSettingValue<std::string>("max-cps");
-            long long minMicros = (limitStr == "5000") ? 200 : 333;
-
-            if (duration_cast<microseconds>(now - lastClickTime).count() < minMicros) {
+            int64_t minMs = Mod::get()->getSettingValue<int64_t>("min-ms");
+            if (minMs > 0 && duration_cast<milliseconds>(now - lastClickTime).count() < minMs) {
                 return;
             }
             lastClickTime = now;
