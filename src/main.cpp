@@ -19,7 +19,7 @@ public:
             for (int i = 1; i <= 5; i++) {
                 std::string key = std::string(types[t]) + "-" + std::to_string(i);
                 auto path = Mod::get()->getSettingValue<std::filesystem::path>(key);
-                std::string pathStr = path.string();
+                std::string pathStr = geode::utils::string::pathToString(path);
                 if (!pathStr.empty() && std::filesystem::exists(path, ec)) {
                     valid.push_back(pathStr);
                 }
