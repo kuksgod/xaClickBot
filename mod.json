@@ -7,33 +7,39 @@
   "id": "lucas2102lu.xaclickbot",
   "name": "xaClickBot",
   "developer": "lucas2102lu",
-  "description": "ClickBot com seletor de arquivos (.mp3, .ogg, .wav) do celular e ate 5 sons por formato.",
+  "description": "ClickBot com seletor de arquivos (.mp3, .ogg, .wav) e slider de milissegundos (ms).",
   "settings": {
     "enabled": {
       "name": "Ativar ClickBot",
       "type": "bool",
       "default": true
     },
-    "max-cps": {
-      "name": "Limite Maximo de CPS",
-      "type": "string",
-      "default": "3000",
-      "one-of": ["3000", "5000"]
+    "min-ms": {
+      "name": "Intervalo Minimo (ms)",
+      "type": "int",
+      "default": 10,
+      "min": 0,
+      "max": 100,
+      "control": {
+        "slider": true,
+        "arrows": true,
+        "input": true
+      }
     },
-    "mp3-1": { "name": "Clique MP3 1", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.mp3"], "description": "MP3" } ] } },
-    "mp3-2": { "name": "Clique MP3 2", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.mp3"], "description": "MP3" } ] } },
-    "mp3-3": { "name": "Clique MP3 3", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.mp3"], "description": "MP3" } ] } },
-    "mp3-4": { "name": "Clique MP3 4", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.mp3"], "description": "MP3" } ] } },
-    "mp3-5": { "name": "Clique MP3 5", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.mp3"], "description": "MP3" } ] } },
-    "ogg-1": { "name": "Clique OGG 1", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.ogg"], "description": "OGG" } ] } },
-    "ogg-2": { "name": "Clique OGG 2", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.ogg"], "description": "OGG" } ] } },
-    "ogg-3": { "name": "Clique OGG 3", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.ogg"], "description": "OGG" } ] } },
-    "ogg-4": { "name": "Clique OGG 4", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.ogg"], "description": "OGG" } ] } },
-    "ogg-5": { "name": "Clique OGG 5", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.ogg"], "description": "OGG" } ] } },
-    "wav-1": { "name": "Clique WAV 1", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.wav"], "description": "WAV" } ] } },
-    "wav-2": { "name": "Clique WAV 2", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.wav"], "description": "WAV" } ] } },
-    "wav-3": { "name": "Clique WAV 3", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.wav"], "description": "WAV" } ] } },
-    "wav-4": { "name": "Clique WAV 4", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.wav"], "description": "WAV" } ] } },
-    "wav-5": { "name": "Clique WAV 5", "type": "file", "default": "", "control": { "dialog": "open", "filters": [ { "files": ["*.wav"], "description": "WAV" } ] } }
+    "mp3-1": { "name": "Clique MP3 1", "type": "file", "default": "" },
+    "mp3-2": { "name": "Clique MP3 2", "type": "file", "default": "" },
+    "mp3-3": { "name": "Clique MP3 3", "type": "file", "default": "" },
+    "mp3-4": { "name": "Clique MP3 4", "type": "file", "default": "" },
+    "mp3-5": { "name": "Clique MP3 5", "type": "file", "default": "" },
+    "ogg-1": { "name": "Clique OGG 1", "type": "file", "default": "" },
+    "ogg-2": { "name": "Clique OGG 2", "type": "file", "default": "" },
+    "ogg-3": { "name": "Clique OGG 3", "type": "file", "default": "" },
+    "ogg-4": { "name": "Clique OGG 4", "type": "file", "default": "" },
+    "ogg-5": { "name": "Clique OGG 5", "type": "file", "default": "" },
+    "wav-1": { "name": "Clique WAV 1", "type": "file", "default": "" },
+    "wav-2": { "name": "Clique WAV 2", "type": "file", "default": "" },
+    "wav-3": { "name": "Clique WAV 3", "type": "file", "default": "" },
+    "wav-4": { "name": "Clique WAV 4", "type": "file", "default": "" },
+    "wav-5": { "name": "Clique WAV 5", "type": "file", "default": "" }
   }
 }
