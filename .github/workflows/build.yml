@@ -20,4 +20,3 @@ jobs:
         with:
           name: xaClickBot-Android64
           path: '**/*.geode'
-          
