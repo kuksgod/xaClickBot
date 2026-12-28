@@ -13,13 +13,14 @@ public:
     static std::vector<std::string> getActiveSounds() {
         std::vector<std::string> valid;
         const char* types[3] = {"mp3", "ogg", "wav"};
+        std::error_code ec;
 
         for (int t = 0; t < 3; t++) {
             for (int i = 1; i <= 5; i++) {
                 std::string key = std::string(types[t]) + "-" + std::to_string(i);
                 auto path = Mod::get()->getSettingValue<std::filesystem::path>(key);
                 std::string pathStr = path.string();
-                if (!pathStr.empty() && std::filesystem::exists(path)) {
+                if (!pathStr.empty() && std::filesystem::exists(path, ec)) {
                     valid.push_back(pathStr);
                 }
             }
