@@ -20,10 +20,12 @@ public:
         for (int t = 0; t < 3; t++) {
             for (int i = 1; i <= 5; i++) {
                 std::string key = std::string(types[t]) + "-" + std::to_string(i);
-                auto path = Mod::get()->getSettingValue<std::filesystem::path>(key);
-                std::string pathStr = geode::utils::string::pathToString(path);
-                if (!pathStr.empty() && std::filesystem::exists(path, ec)) {
-                    valid.push_back(pathStr);
+                if (auto sett = typeinfo_pointer_cast<FileSettingV3>(Mod::get()->getSetting(key))) {
+                    auto path = sett->getValue();
+                    std::string pathStr = geode::utils::string::pathToString(path);
+                    if (!pathStr.empty() && std::filesystem::exists(path, ec)) {
+                        valid.push_back(pathStr);
+                    }
                 }
             }
         }
